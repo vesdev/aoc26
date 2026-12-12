@@ -30,6 +30,12 @@
             clang-tools
             gcc
             clang
+
+            go
+            gopls
+
+            openjdk
+            jdt-language-server
           ];
 
         in
